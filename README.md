@@ -1,39 +1,41 @@
-# Customer Support System
+# 🤖 AI-Powered Customer Support System
 
-A modern, intelligent customer support system that automates ticket management, sentiment analysis, and reply generation using AI technologies.
+A cutting-edge, intelligent customer support system that leverages AI to automate ticket management, sentiment analysis, intelligent summarization, and personalized reply generation.
 
 ## 🎯 Problem Statement
 
-Customer support teams often struggle with managing high volumes of tickets efficiently. Manual classification, sentiment analysis, and reply generation can be time-consuming and prone to errors. This system automates these processes to help agents focus on complex issues while providing instant responses to customers.
+Customer support teams struggle with high ticket volumes, inconsistent response quality, and inefficient triage processes. This system transforms customer support by automating analysis, prioritization, and response generation while maintaining human oversight for complex issues.
 
-## 🚀 Objectives
+## 🚀 Key Features
 
-- Automate ticket classification and prioritization
-- Detect customer sentiment in real-time
-- Generate intelligent summaries and replies
-- Provide an intuitive dashboard for ticket management
-- Enable quick resolution of customer issues
-- Automatically email AI-generated replies to customers
+- 🧠 **AI-Powered Analysis**: Sentiment detection, classification, and intelligent summarization
+- 📧 **Dual Email Automation**: Company notifications + Customer confirmations
+- 🎫 **Complete Ticket Lifecycle**: Create → Analyze → Respond → Resolve → Delete
+- 🔍 **Advanced Search**: Ticket ID lookup with intelligent filtering
+- 📊 **Real-time Dashboard**: Professional UI with sentiment/priority filtering
+- 🎨 **Modern Tech Stack**: React + TypeScript + FastAPI + MongoDB + Gemini AI
 
 ## 🛠 Tech Stack
 
-### Frontend
-- **React.js 18.2+** - Modern UI framework
-- **Tailwind CSS** - Utility-first CSS framework
-- **Vite** - Fast build tool and dev server
-- **Axios** - HTTP client for API calls
+### Frontend Technologies
+- **React 18** - Modern UI framework with hooks
+- **TypeScript** - Type-safe JavaScript development
+- **TailwindCSS** - Utility-first CSS framework
+- **Vite** - Lightning-fast build tool and dev server
+- **Axios** - HTTP client for API communication
 
-### Backend
-- **FastAPI** - Modern, fast web framework for building APIs
-- **Python 3.8+** - Programming language
-- **Uvicorn** - ASGI server
-- **Pydantic** - Data validation using Python type annotations
+### Backend Technologies
+- **FastAPI** - Modern, high-performance web framework
+- **Python 3.9+** - Backend programming language
+- **Uvicorn** - ASGI server for async operations
+- **Pydantic** - Data validation and serialization
+- **Motor** - Async MongoDB driver
 
-### Database & External Services
-- **MongoDB** - NoSQL document database (MongoDB Atlas for cloud)
-- **OpenAI API** - AI/ML for text processing and generation
-- **Resend** - Email service for sending customer replies
-- **Gemini API** - Alternative AI service (backup)
+### Database & AI Services
+- **MongoDB** - NoSQL document database (local or Atlas)
+- **Gemini API** - Google's AI for intelligent analysis
+- **SMTP (Gmail)** - Primary email delivery service
+- **Resend** - Backup email service for reliability
 
 ### Development Tools
 - **ESLint** - JavaScript linting
