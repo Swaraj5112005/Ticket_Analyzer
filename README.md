@@ -1,21 +1,21 @@
-# 🤖 AI-Powered Customer Support System
+# AI-Powered Customer Support System
 
 A cutting-edge, intelligent customer support system that leverages AI to automate ticket management, sentiment analysis, intelligent summarization, and personalized reply generation.
 
-## 🎯 Problem Statement
+## Problem Statement
 
 Customer support teams struggle with high ticket volumes, inconsistent response quality, and inefficient triage processes. This system transforms customer support by automating analysis, prioritization, and response generation while maintaining human oversight for complex issues.
 
-## 🚀 Key Features
+## Key Features
 
-- 🧠 **AI-Powered Analysis**: Sentiment detection, classification, and intelligent summarization
-- 📧 **Dual Email Automation**: Company notifications + Customer confirmations
-- 🎫 **Complete Ticket Lifecycle**: Create → Analyze → Respond → Resolve → Delete
-- 🔍 **Advanced Search**: Ticket ID lookup with intelligent filtering
-- 📊 **Real-time Dashboard**: Professional UI with sentiment/priority filtering
-- 🎨 **Modern Tech Stack**: React + TypeScript + FastAPI + MongoDB + Gemini AI
+- **AI-Powered Analysis**: Sentiment detection, classification, and intelligent summarization
+- **Dual Email Automation**: Company notifications + Customer confirmations
+- **Complete Ticket Lifecycle**: Create → Analyze → Respond → Resolve → Delete
+- **Advanced Search**: Ticket ID lookup with intelligent filtering
+- **Real-time Dashboard**: Professional UI with sentiment/priority filtering
+- **Modern Tech Stack**: React + TypeScript + FastAPI + MongoDB + Gemini AI
 
-## 🛠 Tech Stack
+## Tech Stack
 
 ### Frontend Technologies
 - **React 18** - Modern UI framework with hooks
@@ -41,7 +41,7 @@ Customer support teams struggle with high ticket volumes, inconsistent response 
 - **ESLint** - JavaScript linting
 - **PostCSS** - CSS transformation tool
 
-## ✨ Features
+## Features
 
 ### Core Functionality
 - **Ticket Creation**: Multi-message ticket submission with customer details
@@ -63,7 +63,7 @@ Customer support teams struggle with high ticket volumes, inconsistent response 
 - **Priority Escalation**: Angry customers automatically get high priority
 - **Status Management**: Automatic status updates (Open → Replied)
 
-## 🏗 Architecture
+## Architecture
 
 ```
 ┌─────────────────┐    ┌─────────────────┐    ┌─────────────────┐
@@ -86,7 +86,7 @@ Customer support teams struggle with high ticket volumes, inconsistent response 
                    └─────────────────┘
 ```
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 Project-main/
@@ -114,7 +114,7 @@ Project-main/
 └── README.md                 # This file
 ```
 
-## 🚀 Setup Instructions
+## Setup Instructions
 
 ### Prerequisites
 
@@ -191,7 +191,7 @@ Ensure you have the following installed:
    
    The frontend will run on http://localhost:5173
 
-## 🔧 Environment Variables
+## Environment Variables
 
 ### Backend (.env)
 - `OPENAI_API_KEY`: OpenAI API key for AI features (required)
@@ -202,7 +202,7 @@ Ensure you have the following installed:
 ### Frontend
 No environment variables required. The frontend connects to the backend at `http://localhost:8000` by default.
 
-## 📖 API Endpoints
+## API Endpoints
 
 ### Ticket Management
 - `POST /create-ticket` - Create a new ticket with automatic AI processing
@@ -213,7 +213,7 @@ No environment variables required. The frontend connects to the backend at `http
 ### Email Functionality
 - `POST /tickets/{ticket_id}/send-email` - Send reply to customer
 
-## 🎯 Usage Workflow
+## Usage Workflow
 
 1. **Start both servers** (backend on port 8000, frontend on port 5173)
 2. **Open the frontend** in your browser at http://localhost:5173
@@ -236,7 +236,7 @@ No environment variables required. The frontend connects to the backend at `http
    - Check analytics for system metrics
    - Track response times and customer satisfaction
 
-## 🧪 Testing
+## Testing
 
 ### Test API Endpoints
 ```bash
@@ -259,7 +259,7 @@ Use the provided test scripts:
 - `test_email_flow.py` - Test automatic email functionality
 - `check_tickets.py` - View ticket data
 
-## 🔍 Code Explanation
+## Code Explanation
 
 ### Backend Components
 
@@ -306,7 +306,7 @@ Use the provided test scripts:
 - **Email Integration**: Send replies directly to customers
 - **Edit Functionality**: Customize AI-generated responses
 
-## 🚀 Deployment
+## Deployment
 
 ### Backend Deployment
 1. Set up production environment variables
@@ -324,7 +324,7 @@ Use the provided test scripts:
 - Configure proper indexes for performance
 - Set up backup and monitoring
 
-## 🤝 Contributing
+## Contributing
 
 1. Fork the repository
 2. Create a feature branch: `git checkout -b feature/amazing-feature`
@@ -333,11 +333,11 @@ Use the provided test scripts:
 5. Push to the branch: `git push origin feature/amazing-feature`
 6. Open a Pull Request
 
-## 📄 License
+## License
 
 This project is licensed under the MIT License - see the LICENSE file for details.
 
-## 🆘 Troubleshooting
+## Troubleshooting
 
 ### Common Issues
 
@@ -375,5 +375,4 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ---
 
-**Built with ❤️ using modern web technologies**
 
