@@ -53,7 +53,7 @@ function App() {
           <div className="max-w-3xl">
             <h1 className="text-4xl font-bold tracking-tight">Support Workspace</h1>
             <p className="mt-4 text-slate-200 leading-relaxed">
-              Monitor tickets, generate replies, and review customer sentiment in one polished dashboard.
+              
             </p>
           </div>
         </section>

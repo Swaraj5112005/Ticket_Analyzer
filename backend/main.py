@@ -25,21 +25,17 @@ async def send_email_smtp(to_email, subject, html_content):
         smtp_port = 587
         sender_email = "swarajlakhe2005@gmail.com"
         
-        # Note: You'll need to generate an app password for Gmail
-        # Go to Google Account -> Security -> App Passwords
         app_password = os.getenv("GMAIL_APP_PASSWORD", "your_gmail_app_password_here")
         
-        # Create message
-        msg = MIMEMultipart('alternative')
+        msg = MIMEMultipart('alternative') 
         msg['Subject'] = subject
         msg['From'] = f"Support Team <{sender_email}>"
         msg['To'] = to_email
         
-        # Attach HTML content
         html_part = MIMEText(html_content, 'html')
         msg.attach(html_part)
         
-        # Send email
+
         server = smtplib.SMTP(smtp_server, smtp_port)
         server.starttls()
         server.login(sender_email, app_password)

@@ -11,7 +11,7 @@ const Navbar = ({ activeTab, setActiveTab }) => {
             <div className="h-11 w-11 rounded-2xl bg-gradient-to-r from-cyan-400 to-violet-500 flex items-center justify-center text-slate-950 font-bold">HD</div>
             <div>
               <h1 className="text-2xl font-semibold">HelpDesk</h1>
-              <p className="text-sm text-slate-400">Fast ticket triage and quick replies</p>
+              <p className="text-sm text-slate-400">Fast ticket Analytics and quick replies</p>
             </div>
           </div>
         </div>

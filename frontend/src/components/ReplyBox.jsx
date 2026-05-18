@@ -79,7 +79,7 @@ const ReplyBox = ({ ticketId, initialReply, customerEmail: initialCustomerEmail,
     <div className="bg-white p-6 rounded-3xl shadow-2xl border border-slate-200">
       <div className="flex flex-col md:flex-row md:items-center md:justify-between mb-4 gap-3">
         <div>
-          <h3 className="text-xl font-semibold">Reply Builder</h3>
+          <h3 className="text-xl font-semibold text-slate-900">Reply Builder</h3>
           <p className="text-sm text-slate-500">Generate polished replies and customize the tone instantly.</p>
         </div>
         <div className="text-right text-sm text-slate-400">{status}</div>
